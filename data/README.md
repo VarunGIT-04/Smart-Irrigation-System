@@ -1,0 +1,1 @@
+Generated synthetic dataset files live here. Run `python -m ml.data_preprocessing` to regenerate 6,000 rows. The coefficient values are editable initial reference assumptions, not validated local recommendations.

@@ -1,0 +1,16 @@
+{
+  "features": [
+    "eto",
+    "crop",
+    "growth_stage"
+  ],
+  "target": "water_requirement (ETc mm/day)",
+  "seed": 42,
+  "synthetic_data": true,
+  "metrics": {
+    "mae": 0.005435539875179529,
+    "rmse": 0.00689070261516685,
+    "r2": 0.9999901652336121,
+    "test_rows": 1200
+  }
+}

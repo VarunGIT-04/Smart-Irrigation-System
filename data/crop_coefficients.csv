@@ -1,0 +1,17 @@
+crop,growth_stage,kc,status
+Tomato,Initial,0.6,initial reference assumption; validate locally
+Tomato,Development,1.0,initial reference assumption; validate locally
+Tomato,Mid-season,1.15,initial reference assumption; validate locally
+Tomato,Late-season,0.8,initial reference assumption; validate locally
+Rice,Initial,1.05,initial reference assumption; validate locally
+Rice,Development,1.15,initial reference assumption; validate locally
+Rice,Mid-season,1.2,initial reference assumption; validate locally
+Rice,Late-season,0.9,initial reference assumption; validate locally
+Wheat,Initial,0.7,initial reference assumption; validate locally
+Wheat,Development,1.05,initial reference assumption; validate locally
+Wheat,Mid-season,1.15,initial reference assumption; validate locally
+Wheat,Late-season,0.4,initial reference assumption; validate locally
+Maize,Initial,0.3,initial reference assumption; validate locally
+Maize,Development,0.8,initial reference assumption; validate locally
+Maize,Mid-season,1.2,initial reference assumption; validate locally
+Maize,Late-season,0.6,initial reference assumption; validate locally
