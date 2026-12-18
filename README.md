@@ -37,19 +37,6 @@ Select crop/stage and enter ETo, soil moisture, temperature, humidity, rainfall 
 
 `app.py`, `ml/`, `fuzzy/`, `services/`, `database/`, `routes/`, `templates/`, `static/`, `data/`, `models/`, `tests/`, `docs/`.
 
-## Team contribution
-
-Member 1: dataset, ANN, evaluation. Member 2: fuzzy system, Flask UI, database and integration. Update this section with actual contributions.
-
 ## Future work
 
 Validate crop coefficients and fuzzy rules with local agronomists and field measurements; add seasonal calibration, uncertainty estimates and privacy-reviewed sensor integration.
-
-
-## Project report
-
-`Hybrid_Irrigation_Project_Report.docx` is an editable report draft. Replace the bracketed college, university, student, guide and academic-year details. Use the declaration and certificate formats required by your institution, and verify the team-contribution section before submission.
-
-## GitHub: upload this local project
-
-See `docs/github_guide.md` for the difference between cloning and publishing a project that currently exists only on this computer.
